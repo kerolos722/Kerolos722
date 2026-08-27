@@ -1,7 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=200&section=header&text=Kerolos%20Fady&fontSize=40&fontColor=ffffff&animation=fadeIn&fontWeight=bold" width="100%"/>
-  <h3>Data Scientist | AI & Machine Learning Engineer</h3>
+  <img src="ضع_رابط_صورة_الغلاف_هنا" alt="Kerolos Fady Banner"/>
+  
+  <h2>Data Scientist | AI & Machine Learning Engineer</h2>
 </div>
+
+### 👋 مرحباً! أنا Kerolos Fady
+* طالب في هندسة شبرا، جامعة بنها.
+*
 
 ### Hi there, I'm Kerolos Fady 👋
 
