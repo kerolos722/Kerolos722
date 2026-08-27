@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1&height=250&section=header&text=Kerolos%20Fady&fontSize=50&fontColor=ffffff&animation=fadeIn&fontWeight=bold&desc=Data%20Scientist%20%7C%20AI%20and%20ML%20Engineer&descSize=22&descAlignY=72" width="100%"/>
 </div>
@@ -11,15 +12,20 @@
 
 ---
 
-## 🙋‍♂️ About Me
+##  About Me
 
-* 🚀 **Engineering Student** at Shoubra Faculty of Engineering, Benha University.
-* 📊 **Data Scientist & Machine Learning Engineer** passionate about extracting actionable insights from data and building intelligent predictive systems.
-* 🧠 Always exploring advanced algorithms, data structures, and problem-solving.
+*  **Engineering Student** at Shoubra Faculty of Engineering, Benha University.
+* **Data Science & Machine Learning Engineering Practitioner** passionate about extracting actionable insights from data and building intelligent predictive systems.
+
+###  Technical Focus & Data Science Workflow:
+*  **Exploratory Data Analysis (EDA):** Data cleaning, statistical analysis, and visual data exploration to uncover hidden patterns.
+*  **Data Preprocessing & Feature Engineering:** Handling missing data, feature scaling, encoding categorical values, and creating meaningful metrics.
+* **Machine Learning Engineering & Predictive Modeling:** Building, evaluating, and fine-tuning Classification & Regression models.
+*  **Problem Solving:** Continuously learning advanced algorithms and data structures.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -28,11 +34,12 @@
   <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </div>
 
 ---
 
-## 📈 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kerolos722&show_icons=true&theme=radical" width="48%" />
@@ -40,4 +47,6 @@
 </div>
 
 ---
---
+
+
+---
