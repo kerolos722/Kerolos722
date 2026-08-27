@@ -1,22 +1,25 @@
 <div align="center">
-  <img src="ضع_رابط_صورة_الغلاف_هنا" alt="Kerolos Fady Banner"/>
-  
-  <h2>Data Scientist | AI & Machine Learning Engineer</h2>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1&height=250&section=header&text=Kerolos%20Fady&fontSize=50&fontColor=ffffff&animation=fadeIn&fontWeight=bold&desc=Data%20Scientist%20%7C%20AI%20and%20ML%20Engineer&descSize=22&descAlignY=72" width="100%"/>
 </div>
 
-### 👋 مرحباً! أنا Kerolos Fady
-* طالب في هندسة شبرا، جامعة بنها.
-*
+<div align="center">
+  <a href="https://linkedin.com/in/your-linkedin-profile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://kaggle.com/your-kaggle-profile"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" /></a>
+  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://leetcode.com/your-leetcode-profile"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" /></a>
+</div>
 
-### Hi there, I'm Kerolos Fady 👋
+---
+
+## 🙋‍♂️ About Me
 
 * 🚀 **Engineering Student** at Shoubra Faculty of Engineering, Benha University.
-* 📊 Passionate about **Data Science, Machine Learning, and Artificial Intelligence**.
+* 📊 **Data Scientist & Machine Learning Engineer** passionate about extracting actionable insights from data and building intelligent predictive systems.
 * 🧠 Always exploring advanced algorithms, data structures, and problem-solving.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -24,18 +27,17 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </div>
 
 ---
 
-### 📈 GitHub Stats
+## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kerolos722&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kerolos722&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kerolos722&show_icons=true&theme=radical" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kerolos722&theme=radical" width="48%" />
 </div>
 
+---
 --
